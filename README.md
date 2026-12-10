@@ -27,7 +27,7 @@ This project compares multinomial Logistic Regression and Random Forest for pred
 
 ### Environment & Runtime Notes
 
-- **Python / Libraries:** Use a compatible Python version (Python 3.10+ is recommended) and install `requirements.txt`. The verified Logistic Regression workflow used `scikit-learn==1.8.0`; use the pinned version for reproducibility. Other dependencies include pandas, NumPy, Matplotlib and Seaborn.
+- **Python / Libraries:** Use Python 3.11–3.14 (compatible with scikit-learn 1.8.0) and install `requirements.txt`. The verified Logistic Regression workflow used `scikit-learn==1.8.0`; use the pinned version for reproducibility. Other dependencies include pandas, NumPy, Matplotlib and Seaborn.
 - **Execution order:** Run `notebooks/CPCS433_Shared_Preprocessing.ipynb` first to verify the dataset SHA-256 checksum and shared split/fold manifests. Then run `notebooks/Logistic_Regression.ipynb` and `notebooks/CPCS433_Random_Forest_Final.ipynb` independently. Keep the original dataset files and shared protocol manifests in their documented locations.
 - **Runtime:** The saved Random Forest run recorded 27.2 minutes for nested hyperparameter tuning and 5.7 minutes for final configuration selection (32.9 minutes combined); actual runtime depends on the environment. The full notebook includes additional stages.
 
