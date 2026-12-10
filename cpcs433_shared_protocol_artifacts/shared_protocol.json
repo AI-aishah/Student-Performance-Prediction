@@ -1,0 +1,40 @@
+{
+  "dataset_name": "UCI Student Performance \u2014 Portuguese course",
+  "expected_rows": 649,
+  "expected_columns": 33,
+  "delimiter": ";",
+  "random_seed": 433,
+  "test_size": 0.2,
+  "outer_cv_folds": 5,
+  "inner_cv_folds": 5,
+  "inner_cv_seed": 434,
+  "class_labels": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "primary_selection_metric": "f1_macro",
+  "dataset_file_name": "student-por.csv",
+  "dataset_sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f",
+  "target_definition": {
+    "Low": "G3 = 0\u20139",
+    "Medium": "G3 = 10\u201313",
+    "High": "G3 = 14\u201320"
+  },
+  "raw_data_policy": "Keep all documented-valid values; no row deletion, outlier capping, or manual category merging.",
+  "missing_value_policy": {
+    "numeric": "training-fold median inside the fitted pipeline",
+    "categorical": "training-fold most-frequent value inside the fitted pipeline"
+  },
+  "categorical_encoding": "OneHotEncoder(handle_unknown=ignore) inside the fitted pipeline",
+  "scenario_excluded_columns": {
+    "A_without_G1_G2": [
+      "G1",
+      "G2"
+    ],
+    "B_with_G1_only": [
+      "G2"
+    ],
+    "C_with_G1_G2": []
+  }
+}
